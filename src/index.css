@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-950: #0a0a0f;
+  --color-dark-900: #101016;
+  --color-dark-850: #131319;
+  --color-dark-800: #16161e;
+  --color-dark-700: #1e1e28;
+  --color-dark-600: #2a2a36;
+  --color-dark-500: #3a3a48;
+  --color-khray: #a855f7;
+  --color-khray-light: #c084fc;
+  --color-khray-dim: rgba(168, 85, 247, 0.15);
+  --color-khray-glow: rgba(168, 85, 247, 0.25);
+  --color-khray-dark: #7c3aed;
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #2a2a36 transparent;
+}
