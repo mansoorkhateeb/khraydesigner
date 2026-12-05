@@ -100,8 +100,8 @@ Upload deliverables & resources (up to **50MB/file**) to Supabase Storage — CD
 ### 2 · Configure & Run
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/graphic-client-manager.git
-cd graphic-client-manager
+git clone https://github.com/mansoorkhateeb/khraydesigner.git
+cd khraydesigner
 npm install
 cp .env.example .env
 ```
