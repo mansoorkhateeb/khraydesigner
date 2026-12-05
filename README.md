@@ -215,3 +215,7 @@ Responsive: desktop sidebar → mobile hamburger menu
   <strong>Built with 💜 by Mansoor "Khray"</strong><br/>
   <sub>Graphic Designer · 4+ Years Experience</sub>
 </p>
+
+## License
+
+[MIT](LICENSE)
